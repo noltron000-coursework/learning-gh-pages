@@ -1,12 +1,4 @@
 # MIT License
-
-<!-- LICENSE METADATA -->
-<license type="MIT">
-  <year>{{YEAR}}</year>
-  <copyright-holder>{{COPYRIGHT HOLDER}}</copyright-holder>
-</license>
-<!-- END LICENSE METADATA -->
-
 Copyright (c) {{YEAR}} {{COPYRIGHT HOLDER}}
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
